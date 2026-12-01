@@ -1,7 +1,5 @@
-# Nexus Mingli
-
-刘宇博个人命理日报，提供总览、领域深读与证据台账。
-
-- https://fieldsgroover108-sys.github.io/liu-yubo-mingli-daily/
-- https://fieldsgroover108-sys.github.io/liu-yubo-mingli-daily/domain.html
-- https://fieldsgroover108-sys.github.io/liu-yubo-mingli-daily/evidence.html
+# 刘宇博命理日报 · 网页版
+日期：2026-12-02
+更新：每天 08:30
+内容：一句话、三件事、一个边界；五个角度各一句人话；预测账与反馈账单独记录。
+边界：只作行动提醒，不保证现实结果；医疗、法律、投资、合同、房产、婚姻、子女必须核对现实条件。
