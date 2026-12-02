@@ -111,18 +111,13 @@ h3 { font-size: 20px; margin: 0 0 8px; }
     <header class="hero">
       
     <div class="topline">
-      <div class="brand">命理日报 <span>·</span> 人话版</div>
+      <div class="brand">命理日报 · 人话版</div>
       <div class="topdate">2026-12-02</div>
     </div>
       <div class="kicker">今天的卡片</div>
       <h1>今天先看这一句</h1>
       <p class="lead">今天的主轴是收口：把已经有的事做成一个能交出去的结果，不开新战场。</p>
-      
-    <nav class="nav">
-      <a href="./index.html">今天的卡片</a>
-      <a href="./domain.html">为什么这么说</a>
-      <a href="./evidence.html">这本账</a>
-    </nav>
+      <nav class="nav"><a href="./index.html">今天的卡片</a><a href="./domain.html">为什么这么说</a><a href="./evidence.html">这本账</a></nav>
     </header>
   <section class="section">
     <div class="kicker">今天先记住这一句</div>
@@ -151,21 +146,21 @@ h3 { font-size: 20px; margin: 0 0 8px; }
       <text x="320" y="164" text-anchor="middle" class="wheel-center">今天</text>
       <text x="320" y="188" text-anchor="middle" class="wheel-sub">先看一句</text>
       
-          <line x1="320" y1="170" x2="320" y2="58" stroke="#3d6665" stroke-width="1"/>
-          <circle cx="320" cy="58" r="5" fill="#d8b26a"/>
-          <text x="320" y="44" text-anchor="middle" class="wheel-label">八字｜看今天的节奏</text>
-          <line x1="320" y1="170" x2="500" y2="132" stroke="#3d6665" stroke-width="1"/>
-          <circle cx="500" cy="132" r="5" fill="#d8b26a"/>
-          <text x="500" y="118" text-anchor="middle" class="wheel-label">紫微｜看这周的结构</text>
-          <line x1="320" y1="170" x2="470" y2="268" stroke="#3d6665" stroke-width="1"/>
-          <circle cx="470" cy="268" r="5" fill="#d8b26a"/>
-          <text x="470" y="254" text-anchor="middle" class="wheel-label">六爻｜看单件事的成败</text>
-          <line x1="320" y1="170" x2="170" y2="268" stroke="#3d6665" stroke-width="1"/>
-          <circle cx="170" cy="268" r="5" fill="#d8b26a"/>
-          <text x="170" y="254" text-anchor="middle" class="wheel-label">奇门｜看什么时候动</text>
-          <line x1="320" y1="170" x2="140" y2="132" stroke="#3d6665" stroke-width="1"/>
-          <circle cx="140" cy="132" r="5" fill="#d8b26a"/>
-          <text x="140" y="118" text-anchor="middle" class="wheel-label">梅花｜看有没有新信号</text>
+          <line x1="320" y1="170" x2="320" y2="65" stroke="#3d6665" stroke-width="1"/>
+          <circle cx="320" cy="65" r="5" fill="#d8b26a"/>
+          <text x="320" y="51" text-anchor="middle" class="wheel-label">八字｜看今天的节奏</text>
+          <line x1="320" y1="170" x2="463" y2="138" stroke="#3d6665" stroke-width="1"/>
+          <circle cx="463" cy="138" r="5" fill="#d8b26a"/>
+          <text x="463" y="124" text-anchor="middle" class="wheel-label">紫微｜看这周的结构</text>
+          <line x1="320" y1="170" x2="408" y2="255" stroke="#3d6665" stroke-width="1"/>
+          <circle cx="408" cy="255" r="5" fill="#d8b26a"/>
+          <text x="408" y="241" text-anchor="middle" class="wheel-label">六爻｜看单件事的成败</text>
+          <line x1="320" y1="170" x2="232" y2="255" stroke="#3d6665" stroke-width="1"/>
+          <circle cx="232" cy="255" r="5" fill="#d8b26a"/>
+          <text x="232" y="241" text-anchor="middle" class="wheel-label">奇门｜看什么时候动</text>
+          <line x1="320" y1="170" x2="177" y2="138" stroke="#3d6665" stroke-width="1"/>
+          <circle cx="177" cy="138" r="5" fill="#d8b26a"/>
+          <text x="177" y="124" text-anchor="middle" class="wheel-label">梅花｜看有没有新信号</text>
     </svg>
       <div class="angle-grid">
         
@@ -267,11 +262,27 @@ h3 { font-size: 20px; margin: 0 0 8px; }
       <h2>今天这件事，你做了没有</h2>
       <p class="muted">最省事的方法：直接点卡片上的“做了 / 没做”。如果你在这页上，就复制下面的一个词，回飞书发出去。晚上 20:00 的复盘会把它接上。</p>
       <div class="copy-row">
-        <button class="copy-btn" data-word="已做"><span>做了</span><small>复制“已做”</small></button>
-        <button class="copy-btn" data-word="没做"><span>没做</span><small>复制“没做”</small></button>
-        <button class="copy-btn" data-word="部分做"><span>只做了一部分</span><small>复制“部分做”</small></button>
-        <button class="copy-btn" data-word="暂未有结果"><span>还没结果</span><small>复制“暂未有结果”</small></button>
-        <button class="copy-btn" data-word="跳过"><span>今天跳过</span><small>复制“跳过”</small></button>
+        
+          <button class="copy-btn" data-word="已做">
+            <span>做了</span>
+            <small>复制“已做”</small>
+          </button>
+          <button class="copy-btn" data-word="没做">
+            <span>没做</span>
+            <small>复制“没做”</small>
+          </button>
+          <button class="copy-btn" data-word="部分做">
+            <span>只做了一部分</span>
+            <small>复制“部分做”</small>
+          </button>
+          <button class="copy-btn" data-word="暂未有结果">
+            <span>还没结果</span>
+            <small>复制“暂未有结果”</small>
+          </button>
+          <button class="copy-btn" data-word="跳过">
+            <span>今天跳过</span>
+            <small>复制“跳过”</small>
+          </button>
       </div>
       <p class="copy-note" id="copy-note">今天还没回。选一个词就好。</p>
       <p class="fine">这页是公开网页，不会直接改你电脑上的账；复制这个词，回飞书发出去，才会记进同一本账。</p>
